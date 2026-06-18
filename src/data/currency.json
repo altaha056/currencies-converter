@@ -1,0 +1,154 @@
+{
+  "data": {
+    "AUD": {
+      "code": "AUD",
+      "country": { "name": "Australia", "alpha-2": "AU" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1e6-1f1fa.svg", "code": "au" }
+    },
+    "BRL": {
+      "code": "BRL",
+      "country": { "name": "Brazil", "alpha-2": "BR" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1e7-1f1f7.svg", "code": "br" }
+    },
+    "CAD": {
+      "code": "CAD",
+      "country": { "name": "Canada", "alpha-2": "CA" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1e8-1f1e6.svg", "code": "ca" }
+    },
+    "CHF": {
+      "code": "CHF",
+      "country": { "name": "Switzerland", "alpha-2": "CH" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1e8-1f1ed.svg", "code": "ch" }
+    },
+    "CNY": {
+      "code": "CNY",
+      "country": { "name": "China", "alpha-2": "CN" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1e8-1f1f3.svg", "code": "cn" }
+    },
+    "CZK": {
+      "code": "CZK",
+      "country": { "name": "Czechia", "alpha-2": "CZ" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1e8-1f1ff.svg", "code": "cz" }
+    },
+    "DKK": {
+      "code": "DKK",
+      "country": { "name": "Denmark", "alpha-2": "DK" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1e9-1f1f0.svg", "code": "dk" }
+    },
+    "EUR": {
+      "code": "EUR",
+      "country": { "name": "European Union", "alpha-2": "EU" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1ea-1f1fa.svg", "code": "eu" }
+    },
+    "GBP": {
+      "code": "GBP",
+      "country": { "name": "United Kingdom of Great Britain and Northern Ireland", "alpha-2": "GB" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1ec-1f1e7.svg", "code": "gb" }
+    },
+    "HKD": {
+      "code": "HKD",
+      "country": { "name": "Hong Kong", "alpha-2": "HK" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1ed-1f1f0.svg", "code": "hk" }
+    },
+    "HUF": {
+      "code": "HUF",
+      "country": { "name": "Hungary", "alpha-2": "HU" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1ed-1f1fa.svg", "code": "hu" }
+    },
+    "IDR": {
+      "code": "IDR",
+      "country": { "name": "Indonesia", "alpha-2": "ID" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1ee-1f1e9.svg", "code": "id" }
+    },
+    "ILS": {
+      "code": "ILS",
+      "country": { "name": "Israel", "alpha-2": "IL" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1ee-1f1f1.svg", "code": "il" }
+    },
+    "INR": {
+      "code": "INR",
+      "country": { "name": "India", "alpha-2": "IN" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1ee-1f1f3.svg", "code": "in" }
+    },
+    "ISK": {
+      "code": "ISK",
+      "country": { "name": "Iceland", "alpha-2": "IS" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1ee-1f1f8.svg", "code": "is" }
+    },
+    "JPY": {
+      "code": "JPY",
+      "country": { "name": "Japan", "alpha-2": "JP" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1ef-1f1f5.svg", "code": "jp" }
+    },
+    "KRW": {
+      "code": "KRW",
+      "country": { "name": "Korea, Republic of", "alpha-2": "KR" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1f0-1f1f7.svg", "code": "kr" }
+    },
+    "MXN": {
+      "code": "MXN",
+      "country": { "name": "Mexico", "alpha-2": "MX" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1f2-1f1fd.svg", "code": "mx" }
+    },
+    "MYR": {
+      "code": "MYR",
+      "country": { "name": "Malaysia", "alpha-2": "MY" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1f2-1f1fe.svg", "code": "my" }
+    },
+    "NOK": {
+      "code": "NOK",
+      "country": { "name": "Norway", "alpha-2": "NO" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1f3-1f1f4.svg", "code": "no" }
+    },
+    "NZD": {
+      "code": "NZD",
+      "country": { "name": "New Zealand", "alpha-2": "NZ" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1f3-1f1ff.svg", "code": "nz" }
+    },
+    "PHP": {
+      "code": "PHP",
+      "country": { "name": "Philippines", "alpha-2": "PH" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1f5-1f1ed.svg", "code": "ph" }
+    },
+    "PLN": {
+      "code": "PLN",
+      "country": { "name": "Poland", "alpha-2": "PL" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1f5-1f1f1.svg", "code": "pl" }
+    },
+    "RON": {
+      "code": "RON",
+      "country": { "name": "Romania", "alpha-2": "RO" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1f7-1f1f4.svg", "code": "ro" }
+    },
+    "SEK": {
+      "code": "SEK",
+      "country": { "name": "Sweden", "alpha-2": "SE" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1f8-1f1ea.svg", "code": "se" }
+    },
+    "SGD": {
+      "code": "SGD",
+      "country": { "name": "Singapore", "alpha-2": "SG" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1f8-1f1ec.svg", "code": "sg" }
+    },
+    "THB": {
+      "code": "THB",
+      "country": { "name": "Thailand", "alpha-2": "TH" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1f9-1f1ed.svg", "code": "th" }
+    },
+    "TRY": {
+      "code": "TRY",
+      "country": { "name": "Türkiye", "alpha-2": "TR" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1f9-1f1f7.svg", "code": "tr" }
+    },
+    "USD": {
+      "code": "USD",
+      "country": { "name": "United States of America", "alpha-2": "US" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1fa-1f1f8.svg", "code": "us" }
+    },
+    "ZAR": {
+      "code": "ZAR",
+      "country": { "name": "South Africa", "alpha-2": "ZA" },
+      "flag": { "flag": "https://twemoji.maxcdn.com/2/svg/1f1ff-1f1e6.svg", "code": "za" }
+    }
+  }
+}
